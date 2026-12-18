@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/freelancing",
+      "destination": "/freelancing/index.html"
+    }
+  ]
+}

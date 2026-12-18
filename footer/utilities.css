@@ -1,0 +1,25 @@
+#ik-footer {
+/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
+.relative {
+  position: relative;
+}
+.block {
+  display: block;
+}
+.flex {
+  display: flex;
+}
+.grid {
+  display: grid;
+}
+.inline-flex {
+  display: inline-flex;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.items-center {
+  align-items: center;
+}
+
+}
